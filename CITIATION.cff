@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Automated Micro-Lysimeter for Reference Evapotranspiration ($ET_o$) Measurement"
+
+message: "If you use this hardware design, software, or protocol in your research, please cite it as follows."
+
+type: software
+
+authors:
+  - family-names: "Khoshsimaie Chenar"
+    given-names: "Morteza"
+
+version: "v1.0.0"
+
+date-released: "2026-07-15"
+
+repository-code: "https://github.com/GreenSmart-DSS/Automated-Micro-Lysimeter-Arduino"
+
+url: "https://github.com/GreenSmart-DSS/Automated-Micro-Lysimeter-Arduino/releases/tag/v1.0.0"
+
+license: "MIT"
+
+keywords:
+  - "Micro-Lysimeter"
+  - "Reference Evapotranspiration"
+  - "Arduino"
+  - "Agricultural Water Management"
+  - "Precision Agriculture"
+  - "Load Cell Calibration"
+  - "Hydrological Monitoring"
+  - "Smart Agriculture"
