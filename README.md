@@ -1,4 +1,4 @@
-# Automated Micro-Lysimeter for Reference Evapotranspiration ($ET_o$) Measurement
+# Automated Micro-Lysimeter for Reference Evapotranspiration (ETo) Measurement
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Hardware: Arduino](https://img.shields.io/badge/Hardware-Arduino-blue.svg)](https://www.arduino.cc/)
